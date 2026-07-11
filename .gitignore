@@ -22,3 +22,6 @@ logs
 .env
 .env.*
 !.env.example
+
+# 报告插图素材（不属于站点构建产物）
+report-assets
